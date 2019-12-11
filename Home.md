@@ -6,6 +6,7 @@ ATMEGA 328 ir augstas veiktspējas 8 bitu mikrokontrolieris. 32 savienojum adata
 ![](https://www.microchip.com/_images/ics/medium-ATmega328-TQFP-32.png)
 ## Arduino Nano
 Arduino Nano ir maza mikroshēma. Tā ir pilnvērtīga un saderīga ar "maizes dēli(bredboard)" mikroshēma, kas ir balstīta uz ATMEGA 328.
+Komponenšu saraksts (https://www.arduino.cc/en/uploads/Main/ArduinoNanoManual23.pdf)
 #### Darbošanās spriegums: 5V
 #### Ienākošais spriegums(ieteicamais): 7-12V
 #### Ienākošais spriegums(min-max): 6-20V
